@@ -173,6 +173,7 @@ jobs:
           cd /tmp/openwrt-natmapt
           git checkout upstream/master -- . \
             ':!.github/' \
+            ':!patches' \
             ':!SECURITY.md' \
             ':!LICENSE' \
             ':!CONTRIBUTING.md'
